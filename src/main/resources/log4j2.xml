@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN">
+
+    <Properties>
+        <Property name="LOG_PATTERN">
+            %d{dd-MM-yyyy HH:mm:ss} [%t] %-5level %logger{36} - %msg%n
+        </Property>
+    
+
+        <Property name="LOG_FILE_PATH">logs/automation.log</Property>
+   
+    </Properties>
+
+
+    <Appenders>
+
+        <Console name="ConsoleAppender" target="SYSTEM_OUT">
+          
+            <PatternLayout pattern="${LOG_PATTERN}"/>
+            
+        </Console>
+
+        <RollingFile name="FileAppender"
+                     fileName="${LOG_FILE_PATH}"
+                     filePattern="logs/automation-%d{dd-MM-yyyy}-%i.log.gz">
+           
+
+            <PatternLayout pattern="${LOG_PATTERN}"/>
+            
+
+            <Policies>
+               
+                <TimeBasedTriggeringPolicy interval="1" modulate="true"/>
+                
+
+                <SizeBasedTriggeringPolicy size="10MB"/>
+              
+            </Policies>
+
+            <DefaultRolloverStrategy max="10"/>
+           
+        </RollingFile>
+
+    </Appenders>
+
+
+    <Loggers>
+
+  
+        <Root level="INFO">
+   
+            <AppenderRef ref="ConsoleAppender"/>
+       
+            <AppenderRef ref="FileAppender"/>
+          
+        </Root>
+
+     
+        <Logger name="pages" level="DEBUG" additivity="false">
+     
+            <AppenderRef ref="ConsoleAppender"/>
+            <AppenderRef ref="FileAppender"/>
+        </Logger>
+
+        <Logger name="tests" level="DEBUG" additivity="false">
+       
+            <AppenderRef ref="ConsoleAppender"/>
+            <AppenderRef ref="FileAppender"/>
+        </Logger>
+
+    </Loggers>
+
+</Configuration>

@@ -1,0 +1,4 @@
+username,password,expectedResult
+yegax23698@pckage.com,Test@1234,success
+wrongemail@gmail.com,wrongpass,failure
+yegax23698@pckage.com,wrongpass,failure

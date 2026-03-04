@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
+         http://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+    <modelVersion>4.0.0</modelVersion>
+    <!-- modelVersion → always 4.0.0 for Maven 2 and above → do not change this -->
+
+    <!-- ========== Project Info ========== -->
+    <groupId>com.automationexercise</groupId>
+    <!-- groupId → unique identifier for your project/company → like a package name -->
+
+    <artifactId>AutomationFramework</artifactId>
+    <!-- artifactId → name of your project → this becomes your jar file name -->
+
+    <version>1.0-SNAPSHOT</version>
+    <!-- version → current version of your project → SNAPSHOT means in development -->
+
+    <packaging>jar</packaging>
+    <!-- packaging → how project is packaged → jar is standard for java projects -->
+
+    <!-- ========== Properties ========== -->
+    <properties>
+        <maven.compiler.source>11</maven.compiler.source>
+        <!-- source → java version used to write code → using Java 11 -->
+
+        <maven.compiler.target>11</maven.compiler.target>
+        <!-- target → java version used to compile code → must match source -->
+
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <!-- sourceEncoding → character encoding for source files → UTF-8 is standard -->
+
+        <selenium.version>4.18.1</selenium.version>
+        <!-- selenium.version → storing version as property → easy to update in one place -->
+
+        <testng.version>7.9.0</testng.version>
+        <!-- testng.version → storing TestNG version as property -->
+
+        <extentreports.version>5.1.1</extentreports.version>
+        <!-- extentreports.version → storing ExtentReports version as property -->
+
+        <log4j.version>2.22.1</log4j.version>
+        <!-- log4j.version → storing Log4j version as property -->
+    </properties>
+
+    <!-- ========== Dependencies ========== -->
+    <dependencies>
+
+        <!-- Selenium WebDriver → core library for browser automation -->
+        <dependency>
+            <groupId>org.seleniumhq.selenium</groupId>
+            <artifactId>selenium-java</artifactId>
+            <version>${selenium.version}</version>
+            <!-- ${selenium.version} → picks version from properties above → 4.18.1 -->
+            <!-- selenium-java → includes all selenium libraries for java -->
+        </dependency>
+
+        <!-- WebDriverManager → automatically downloads browser drivers -->
+        <dependency>
+            <groupId>io.github.bonigarcia</groupId>
+            <artifactId>webdrivermanager</artifactId>
+            <version>5.7.0</version>
+            <!-- webdrivermanager → no need to manually download chromedriver.exe -->
+            <!-- automatically detects browser version and downloads matching driver -->
+        </dependency>
+
+        <!-- TestNG → test framework for annotations and test execution -->
+        <dependency>
+            <groupId>org.testng</groupId>
+            <artifactId>testng</artifactId>
+            <version>${testng.version}</version>
+  
+            <!-- scope=test → this dependency only available during test execution -->
+        </dependency>
+
+        <!-- ExtentReports → generates beautiful HTML test reports -->
+        <dependency>
+            <groupId>com.aventstack</groupId>
+            <artifactId>extentreports</artifactId>
+            <version>${extentreports.version}</version>
+            <!-- extentreports → generates detailed HTML report with screenshots -->
+        </dependency>
+
+        <!-- Log4j API → logging framework for test steps and errors -->
+        <dependency>
+            <groupId>org.apache.logging.log4j</groupId>
+            <artifactId>log4j-api</artifactId>
+            <version>${log4j.version}</version>
+            <!-- log4j-api → provides Logger interface for logging -->
+        </dependency>
+
+        <!-- Log4j Core → implementation of log4j logging -->
+        <dependency>
+            <groupId>org.apache.logging.log4j</groupId>
+            <artifactId>log4j-core</artifactId>
+            <version>${log4j.version}</version>
+            <!-- log4j-core → actual implementation that writes logs to file/console -->
+        </dependency>
+
+        <!-- Apache Commons IO → used for file operations like copying screenshots -->
+        <dependency>
+            <groupId>commons-io</groupId>
+            <artifactId>commons-io</artifactId>
+            <version>2.15.1</version>
+            <!-- commons-io → provides FileUtils.copyFile() used in ScreenshotUtil -->
+        </dependency>
+
+        <!-- Apache POI → used for reading Excel files if needed -->
+        <dependency>
+            <groupId>org.apache.poi</groupId>
+            <artifactId>poi-ooxml</artifactId>
+            <version>5.2.5</version>
+            <!-- poi-ooxml → reads .xlsx Excel files → for data driven testing -->
+        </dependency>
+
+        <!-- JSON Simple → used for reading JSON files if needed -->
+        <dependency>
+            <groupId>com.googlecode.json-simple</groupId>
+            <artifactId>json-simple</artifactId>
+            <version>1.1.1</version>
+            <!-- json-simple → reads .json files → for data driven testing -->
+        </dependency>
+
+    </dependencies>
+
+    <!-- ========== Build Configuration ========== -->
+    <build>
+        <plugins>
+
+            <!-- Maven Compiler Plugin → compiles java source code -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.12.1</version>
+                <!-- maven-compiler-plugin → handles compilation of java files -->
+                <configuration>
+                    <source>11</source>
+                    <!-- source → compile using java 11 syntax -->
+                    <target>11</target>
+                    <!-- target → generate bytecode compatible with java 11 -->
+                </configuration>
+            </plugin>
+
+            <!-- Maven Surefire Plugin → runs TestNG tests via Maven -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>3.2.5</version>
+                <!-- maven-surefire-plugin → executes tests when you run 'mvn test' -->
+                <configuration>
+                    <suiteXmlFiles>
+                        <suiteXmlFile>testng.xml</suiteXmlFile>
+                        <!-- pointing to our testng.xml → maven uses this to run tests -->
+                        <!-- run 'mvn test' → maven reads testng.xml → runs all tests -->
+                    </suiteXmlFiles>
+                    <testFailureIgnore>false</testFailureIgnore>
+                    <!-- testFailureIgnore=false → build fails if any test fails -->
+                    <!-- useful in CI/CD → pipeline stops if tests fail -->
+                </configuration>
+            </plugin>
+
+        </plugins>
+    </build>
+
+</project>
