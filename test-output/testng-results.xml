@@ -2,74 +2,74 @@
 <testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-03-04T11:55:32 IST" name="AutomationExercise Suite" finished-at="2026-03-04T11:57:15 IST" duration-ms="102764">
+  <suite started-at="2026-03-04T12:44:11 IST" name="AutomationExercise Suite" finished-at="2026-03-04T12:45:46 IST" duration-ms="94990">
     <groups>
     </groups>
-    <test started-at="2026-03-04T11:55:32 IST" name="All Tests" finished-at="2026-03-04T11:57:15 IST" duration-ms="102764">
+    <test started-at="2026-03-04T12:44:11 IST" name="All Tests" finished-at="2026-03-04T12:45:46 IST" duration-ms="94990">
       <class name="tests.LoginTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@c730b35]" started-at="2026-03-04T11:55:33 IST" name="setup" finished-at="2026-03-04T11:55:41 IST" duration-ms="7609" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@c730b35]" started-at="2026-03-04T12:44:12 IST" name="setup" finished-at="2026-03-04T12:44:21 IST" duration-ms="8851" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="invalidLoginTest()[pri:0, instance:tests.LoginTest@c730b35]" started-at="2026-03-04T11:55:41 IST" name="invalidLoginTest" finished-at="2026-03-04T11:55:48 IST" duration-ms="7706" status="PASS">
+        <test-method signature="invalidLoginTest()[pri:0, instance:tests.LoginTest@c730b35]" started-at="2026-03-04T12:44:21 IST" name="invalidLoginTest" finished-at="2026-03-04T12:44:27 IST" duration-ms="5906" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- invalidLoginTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@c730b35]" started-at="2026-03-04T11:55:48 IST" name="tearDown" finished-at="2026-03-04T11:55:49 IST" duration-ms="590" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@c730b35]" started-at="2026-03-04T12:44:27 IST" name="tearDown" finished-at="2026-03-04T12:44:27 IST" duration-ms="718" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@c730b35]" started-at="2026-03-04T11:55:49 IST" name="setup" finished-at="2026-03-04T11:55:54 IST" duration-ms="4870" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@c730b35]" started-at="2026-03-04T12:44:27 IST" name="setup" finished-at="2026-03-04T12:44:33 IST" duration-ms="5382" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="validLoginTest()[pri:0, instance:tests.LoginTest@c730b35]" started-at="2026-03-04T11:55:54 IST" name="validLoginTest" finished-at="2026-03-04T11:56:08 IST" duration-ms="14483" status="PASS">
+        <test-method signature="validLoginTest()[pri:0, instance:tests.LoginTest@c730b35]" started-at="2026-03-04T12:44:33 IST" name="validLoginTest" finished-at="2026-03-04T12:44:41 IST" duration-ms="7769" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- validLoginTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@c730b35]" started-at="2026-03-04T11:56:08 IST" name="tearDown" finished-at="2026-03-04T11:56:09 IST" duration-ms="505" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@c730b35]" started-at="2026-03-04T12:44:41 IST" name="tearDown" finished-at="2026-03-04T12:44:41 IST" duration-ms="557" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- tests.LoginTest -->
       <class name="tests.CartTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.CartTest@4e08711f]" started-at="2026-03-04T11:56:26 IST" name="setup" finished-at="2026-03-04T11:56:31 IST" duration-ms="5584" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.CartTest@4e08711f]" started-at="2026-03-04T12:44:55 IST" name="setup" finished-at="2026-03-04T12:45:01 IST" duration-ms="6538" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="addProductsToCartTest()[pri:0, instance:tests.CartTest@4e08711f]" started-at="2026-03-04T11:56:31 IST" name="addProductsToCartTest" finished-at="2026-03-04T11:56:45 IST" duration-ms="13788" status="PASS">
+        <test-method signature="addProductsToCartTest()[pri:0, instance:tests.CartTest@4e08711f]" started-at="2026-03-04T12:45:01 IST" name="addProductsToCartTest" finished-at="2026-03-04T12:45:13 IST" duration-ms="11688" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- addProductsToCartTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.CartTest@4e08711f]" started-at="2026-03-04T11:56:45 IST" name="tearDown" finished-at="2026-03-04T11:56:46 IST" duration-ms="561" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.CartTest@4e08711f]" started-at="2026-03-04T12:45:13 IST" name="tearDown" finished-at="2026-03-04T12:45:13 IST" duration-ms="425" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- tests.CartTest -->
       <class name="tests.CheckoutTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.CheckoutTest@bcec361]" started-at="2026-03-04T11:56:46 IST" name="setup" finished-at="2026-03-04T11:56:51 IST" duration-ms="4856" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.CheckoutTest@bcec361]" started-at="2026-03-04T12:45:13 IST" name="setup" finished-at="2026-03-04T12:45:19 IST" duration-ms="5172" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="completeCheckoutTest()[pri:0, instance:tests.CheckoutTest@bcec361]" started-at="2026-03-04T11:56:51 IST" name="completeCheckoutTest" finished-at="2026-03-04T11:57:15 IST" duration-ms="23962" status="PASS">
+        <test-method signature="completeCheckoutTest()[pri:0, instance:tests.CheckoutTest@bcec361]" started-at="2026-03-04T12:45:19 IST" name="completeCheckoutTest" finished-at="2026-03-04T12:45:45 IST" duration-ms="26735" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- completeCheckoutTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.CheckoutTest@bcec361]" started-at="2026-03-04T11:57:15 IST" name="tearDown" finished-at="2026-03-04T11:57:15 IST" duration-ms="580" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.CheckoutTest@bcec361]" started-at="2026-03-04T12:45:45 IST" name="tearDown" finished-at="2026-03-04T12:45:46 IST" duration-ms="807" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- tests.CheckoutTest -->
       <class name="tests.SearchTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.SearchTest@4b2bac3f]" started-at="2026-03-04T11:56:09 IST" name="setup" finished-at="2026-03-04T11:56:14 IST" duration-ms="4698" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.SearchTest@4b2bac3f]" started-at="2026-03-04T12:44:41 IST" name="setup" finished-at="2026-03-04T12:44:46 IST" duration-ms="4957" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="searchMultipleProductsTest()[pri:0, instance:tests.SearchTest@4b2bac3f]" started-at="2026-03-04T11:56:14 IST" name="searchMultipleProductsTest" finished-at="2026-03-04T11:56:25 IST" duration-ms="11707" status="PASS">
+        <test-method signature="searchMultipleProductsTest()[pri:0, instance:tests.SearchTest@4b2bac3f]" started-at="2026-03-04T12:44:46 IST" name="searchMultipleProductsTest" finished-at="2026-03-04T12:44:54 IST" duration-ms="8067" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- searchMultipleProductsTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.SearchTest@4b2bac3f]" started-at="2026-03-04T11:56:25 IST" name="tearDown" finished-at="2026-03-04T11:56:26 IST" duration-ms="504" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.SearchTest@4b2bac3f]" started-at="2026-03-04T12:44:54 IST" name="tearDown" finished-at="2026-03-04T12:44:55 IST" duration-ms="631" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->

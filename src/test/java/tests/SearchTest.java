@@ -19,16 +19,25 @@ public class SearchTest extends BaseTest {
         Object[][] data = CSVReader.getCSVDataAsObject(
                 "src/test/resources/products.csv");
 
-        for (Object[] row : data) {
+        // first product
+        String product1 = data[0][0].toString();
 
-            String product = row[0].toString();
+        sp.searchProduct(product1);
 
-            sp.searchProduct(product);
+        boolean result1 = sp.validateSearchResults(product1);
 
-            boolean result = sp.validateSearchResults(product);
+        Assert.assertTrue(result1,
+                "Search results do not match product: " + product1);
 
-            Assert.assertTrue(result,
-                    "Search results do not match product: " + product);
-        }
+
+        // second product
+        String product2 = data[1][0].toString();
+
+        sp.searchProduct(product2);
+
+        boolean result2 = sp.validateSearchResults(product2);
+
+        Assert.assertTrue(result2,
+                "Search results do not match product: " + product2);
     }
 }

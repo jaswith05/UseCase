@@ -14,12 +14,12 @@ public class SearchPage extends BasePage {
 
     WebDriverWait wait;
 
-   
     By productsButton = By.xpath("//a[@href='/products']");
     By searchBox = By.id("search_product");
     By searchButton = By.id("submit_search");
 
-   
+    By searchedProductsTitle = By.xpath("//h2[contains(text(),'Searched Products')]");
+
     By productTitles = By.xpath("//div[@class='productinfo text-center']/p");
 
     public SearchPage() {
@@ -39,7 +39,6 @@ public class SearchPage extends BasePage {
         );
     }
 
- 
     public void openProductsPage() {
 
         driver.findElement(productsButton).click();
@@ -61,28 +60,25 @@ public class SearchPage extends BasePage {
 
         driver.findElement(searchButton).click();
 
-        wait.until(ExpectedConditions.visibilityOfElementLocated(productTitles));
+        wait.until(ExpectedConditions.visibilityOfElementLocated(searchedProductsTitle));
 
         removeAds();
     }
 
-    
     public boolean validateSearchResults(String product) {
 
-        List<WebElement> results = driver.findElements(productTitles);
-
-        boolean productFound = false;
+        List<WebElement> results =
+                wait.until(ExpectedConditions.visibilityOfAllElementsLocatedBy(productTitles));
 
         for (WebElement item : results) {
 
             String name = item.getText().toLowerCase();
 
             if (name.contains(product.toLowerCase())) {
-                productFound = true;
-                break;
+                return true;
             }
         }
 
-        return productFound;
+        return false;
     }
 }

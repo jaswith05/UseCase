@@ -13,13 +13,6 @@
           <include name="searchMultipleProductsTest"/>
         </methods>
       </class> <!-- tests.SearchTest -->
-      <class name="tests.CartTest">
-        <methods>
-          <include name="setup"/>
-          <include name="tearDown"/>
-          <include name="addProductsToCartTest"/>
-        </methods>
-      </class> <!-- tests.CartTest -->
     </classes>
   </test> <!-- All Tests(failed) -->
 </suite> <!-- Failed suite [AutomationExercise Suite] -->
